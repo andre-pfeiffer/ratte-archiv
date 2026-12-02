@@ -1,8 +1,8 @@
 # A1000 ROM Socket / Low-cost ROM adapters for Kickstart in the Amiga 1000
 
-> **EN:** A1000 ROM Socket is a series of two low-cost adapters that let the Amiga 1000 run a Kickstart ROM (256 or 512 KB) instead of loading Kickstart from disk: a BootROM version, a CPU socket version, and a version that can be switched between ROM and disk operation.
+> **EN:** A1000 ROM Socket is a series of three low-cost adapters that let the Amiga 1000 run a Kickstart ROM (256 or 512 KB) instead of loading Kickstart from disk: a BootROM version, a CPU socket version, and a version that can be switched between ROM and disk operation.
 >
-> **DE:** A1000 ROM Socket ist eine Reihe von zwei preiswerten Adaptern, mit denen der Amiga 1000 ein Kickstart-ROM (256 oder 512 KB) nutzen kann, statt Kickstart von Diskette zu laden: eine BootROM-Version, eine CPU-Sockel-Version und eine Version, die zwischen ROM- und Disk-Betrieb umschaltbar ist.
+> **DE:** A1000 ROM Socket ist eine Reihe von drei preiswerten Adaptern, mit denen der Amiga 1000 ein Kickstart-ROM (256 oder 512 KB) nutzen kann, statt Kickstart von Diskette zu laden: eine BootROM-Version, eine CPU-Sockel-Version und eine Version, die zwischen ROM- und Disk-Betrieb umschaltbar ist.
 
 ## Release Information / Eckdaten
 
@@ -173,7 +173,7 @@ The CPU-ROM adapter was later published as a board layout (download with a viewe
 
 ### Use in the Holzbrett
 
-The Holzbrett Amiga runs its Kickstart3.9 ROM through this solution. The EPROM was prepared by an acquaintance, because I did not have my own programmer. See [Holzbrett](../holzbrett/).
+The Holzbrett Amiga runs its Kickstart/OS 3.9 ROM through this solution. The EPROM was prepared by an acquaintance, because I did not have my own programmer. See [Holzbrett](../holzbrett/).
 
 **Disclaimer.** As always, I accept no liability for damage to your hardware.
 
@@ -185,7 +185,32 @@ The Holzbrett Amiga runs its Kickstart3.9 ROM through this solution. The EPROM w
 
 ### References / Quellen
 
-- A1K forum, Holzbrett thread: part 1 [(pictures)](https://www.a1k.org/forum/index.php?threads/6745/post-100218) and [(wiring)](https://www.a1k.org/forum/index.php?threads/6745/post-100221), part 2 [(pictures)](https://www.a1k.org/forum/index.php?threads/6745/post-100237) and [(wiring)](https://www.a1k.org/forum/index.php?threads/6745/post-100245), part 3 [(switchable)](https://www.a1k.org/forum/index.php?threads/6745/post-100270), [board layout](https://www.a1k.org/forum/index.php?threads/6745/post-208742)
+- A1K forum, Holzbrett thread: part 1 
+
+[(pictures)](https://www.a1k.org/forum/index.php?threads/6745/post-100218) 
+
+and 
+
+[(wiring)](https://www.a1k.org/forum/index.php?threads/6745/post-100221), 
+
+part 2 
+
+[(pictures)](https://www.a1k.org/forum/index.php?threads/6745/post-100237) 
+
+and 
+
+[(wiring)](https://www.a1k.org/forum/index.php?threads/6745/post-100245), 
+
+part 3 
+
+[(switchable)](https://www.a1k.org/forum/index.php?threads/6745/post-100270), 
+
+[board layout](https://www.a1k.org/forum/index.php?threads/6745/post-208742)
+
+- amiga-news.de, "Layout for A1000-CPU-ROM-adapter available", 5 November 2008: 
+
+<https://amiga-news.de/en/news/AN-2008-11-00017-EN.html>
+
 - "Kickplatine" of the Amiga Magazin (installation of part 1): 
 
 <https://www.a1k.org/a1000/hardware/kickswitch/kickswitch.php>
@@ -347,7 +372,7 @@ Der CPU-ROM-Adapter wurde später als Platinenlayout veröffentlicht (Download m
 
 ### Einsatz im Holzbrett
 
-Das Holzbrett-Amiga betreibt sein Kickstart3.9-ROM über diese Lösung. Das EPROM wurde von einem Bekannten vorbereitet, weil ich keinen eigenen Brenner hatte. Siehe [Holzbrett](../holzbrett/).
+Das Holzbrett-Amiga betreibt sein Kickstart/OS-3.9-ROM über diese Lösung. Das EPROM wurde von einem Bekannten vorbereitet, weil ich keinen eigenen Brenner hatte. Siehe [Holzbrett](../holzbrett/).
 
 **Haftungsausschluss.** Ich übernehme wie immer keine Haftung für Schäden an eurer Hardware.
 
@@ -359,7 +384,32 @@ Das Holzbrett-Amiga betreibt sein Kickstart3.9-ROM über diese Lösung. Das EPRO
 
 ### Quellen
 
-- A1K-Forum, Holzbrett-Thread: Teil 1 [(Bilder)](https://www.a1k.org/forum/index.php?threads/6745/post-100218) und [(Verdrahtung)](https://www.a1k.org/forum/index.php?threads/6745/post-100221), Teil 2 [(Bilder)](https://www.a1k.org/forum/index.php?threads/6745/post-100237) und [(Verdrahtung)](https://www.a1k.org/forum/index.php?threads/6745/post-100245), Teil 3 [(umschaltbar)](https://www.a1k.org/forum/index.php?threads/6745/post-100270), [Platinenlayout](https://www.a1k.org/forum/index.php?threads/6745/post-208742)
+- A1K-Forum, Holzbrett-Thread: Teil 1 
+
+[(Bilder)](https://www.a1k.org/forum/index.php?threads/6745/post-100218) 
+
+und 
+
+[(Verdrahtung)](https://www.a1k.org/forum/index.php?threads/6745/post-100221), 
+
+Teil 2 
+
+[(Bilder)](https://www.a1k.org/forum/index.php?threads/6745/post-100237) 
+
+und 
+
+[(Verdrahtung)](https://www.a1k.org/forum/index.php?threads/6745/post-100245), 
+
+Teil 3 
+
+[(umschaltbar)](https://www.a1k.org/forum/index.php?threads/6745/post-100270), 
+
+[Platinenlayout](https://www.a1k.org/forum/index.php?threads/6745/post-208742)
+
+- amiga-news.de, „Layout for A1000-CPU-ROM-adapter available“, 5. November 2008: 
+
+<https://amiga-news.de/en/news/AN-2008-11-00017-EN.html>
+
 - „Kickplatine“ des Amiga-Magazins (Einbau von Teil 1): 
 
 <https://www.a1k.org/a1000/hardware/kickswitch/kickswitch.php>
@@ -375,4 +425,3 @@ Das Holzbrett-Amiga betreibt sein Kickstart3.9-ROM über diese Lösung. Das EPRO
 ---
 
 <sub>Project page last updated / Seite zuletzt aktualisiert: 2026-11-15</sub>
-
