@@ -185,25 +185,13 @@ The Holzbrett Amiga runs its Kickstart/OS 3.9 ROM through this solution. The EPR
 
 ### References / Quellen
 
-- A1K forum, Holzbrett thread: part 1 
+- A1K forum, Holzbrett thread: 
 
-[(pictures)](https://www.a1k.org/forum/index.php?threads/6745/post-100218) 
+part 1 [(pictures)](https://www.a1k.org/forum/index.php?threads/6745/post-100218) and [(wiring)](https://www.a1k.org/forum/index.php?threads/6745/post-100221), 
 
-and 
+part 2 [(pictures)](https://www.a1k.org/forum/index.php?threads/6745/post-100237) and [(wiring)](https://www.a1k.org/forum/index.php?threads/6745/post-100245), 
 
-[(wiring)](https://www.a1k.org/forum/index.php?threads/6745/post-100221), 
-
-part 2 
-
-[(pictures)](https://www.a1k.org/forum/index.php?threads/6745/post-100237) 
-
-and 
-
-[(wiring)](https://www.a1k.org/forum/index.php?threads/6745/post-100245), 
-
-part 3 
-
-[(switchable)](https://www.a1k.org/forum/index.php?threads/6745/post-100270), 
+part 3 [(switchable)](https://www.a1k.org/forum/index.php?threads/6745/post-100270), 
 
 [board layout](https://www.a1k.org/forum/index.php?threads/6745/post-208742)
 
@@ -384,25 +372,13 @@ Das Holzbrett-Amiga betreibt sein Kickstart/OS-3.9-ROM über diese Lösung. Das 
 
 ### Quellen
 
-- A1K-Forum, Holzbrett-Thread: Teil 1 
+- A1K-Forum, Holzbrett-Thread: 
 
-[(Bilder)](https://www.a1k.org/forum/index.php?threads/6745/post-100218) 
+Teil 1 [(Bilder)](https://www.a1k.org/forum/index.php?threads/6745/post-100218) und [(Verdrahtung)](https://www.a1k.org/forum/index.php?threads/6745/post-100221), 
 
-und 
+Teil 2 [(Bilder)](https://www.a1k.org/forum/index.php?threads/6745/post-100237) und [(Verdrahtung)](https://www.a1k.org/forum/index.php?threads/6745/post-100245), 
 
-[(Verdrahtung)](https://www.a1k.org/forum/index.php?threads/6745/post-100221), 
-
-Teil 2 
-
-[(Bilder)](https://www.a1k.org/forum/index.php?threads/6745/post-100237) 
-
-und 
-
-[(Verdrahtung)](https://www.a1k.org/forum/index.php?threads/6745/post-100245), 
-
-Teil 3 
-
-[(umschaltbar)](https://www.a1k.org/forum/index.php?threads/6745/post-100270), 
+Teil 3 [(umschaltbar)](https://www.a1k.org/forum/index.php?threads/6745/post-100270), 
 
 [Platinenlayout](https://www.a1k.org/forum/index.php?threads/6745/post-208742)
 
