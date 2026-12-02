@@ -131,12 +131,12 @@ See [Holzbrett](../projects/holzbrett/).
 
 Das Holzbrett begann als Amiga-1000-Mainboard auf einer Sperrholzplatte und wuchs zu einem Gesamtsystem: ein Amiga 1000 und ein x86-PC auf einem Brett, mit einem KVM-Switch. Mehrere Projekte entstanden daraus:
 
-- 26 Mai 2007: Der Thread im A1K-Forum beginnt: ein Amiga-1000-Mainboard auf einem Holzbrett
-- 28 Mai bis 1 Juni 2007: [Video Port](../projects/a1000videoport/), erster Test mit 15 und 31 kHz
-- 29 Juni 2007: [PSU Tick](../projects/a1000psutick/), eine TICK-Schaltung für ATX-Netzteile; am 1. Juli funktioniert sie
-- August bis Oktober 2007: [ROM Socket](../projects/a1000romsocket/), ROM-Adapter in drei Teilen, der letzte umschaltbar zwischen ROM- und Disk-Betrieb (24 Oktober)
-- 29 November 2007: [Audio](../projects/a1000audio/), ein per Power-LED schaltbarer Audiofilter; 31. Dezember: der [Audio Mixer](../projects/a1000audiomixer/)
-- 1 Dezember 2007: Gesamtübersicht des Systems, mit PC und KVM-Switch
+- 26. Mai 2007: Der Thread im A1K-Forum beginnt: ein Amiga-1000-Mainboard auf einem Holzbrett
+- 28. Mai bis 1. Juni 2007: [Video Port](../projects/a1000videoport/), erster Test mit 15 und 31 kHz
+- 29. Juni 2007: [PSU Tick](../projects/a1000psutick/), eine TICK-Schaltung für ATX-Netzteile; am 1. Juli funktioniert sie
+- August bis Oktober 2007: [ROM Socket](../projects/a1000romsocket/), ROM-Adapter in drei Teilen, der letzte umschaltbar zwischen ROM- und Disk-Betrieb (24. Oktober)
+- 29. November 2007: [Audio](../projects/a1000audio/), ein per Power-LED schaltbarer Audiofilter; 31. Dezember: der [Audio Mixer](../projects/a1000audiomixer/)
+- 1. Dezember 2007: Gesamtübersicht des Systems, mit PC und KVM-Switch
 
 Siehe [Holzbrett](../projects/holzbrett/).
 
@@ -198,19 +198,15 @@ Version 40.6 war der letzte Feinschliff von HighGFX. Ich habe den Treiber gründ
 
 Diese Entwicklung führte die ursprüngliche Idee weiter und verbesserte die Unterstützung moderner Displays und höherer Auflösungen.
 
-### 2009 – KickTOS
+### October 2008 – KickTOS
 
 #### English
 
-KickTOS combined Atari TOS 1.04 with Amiga-specific adaptations.
-
-The project explored the architectural similarities between Atari and Amiga systems and used them to create an alternative boot environment.
+On 25 October 2008, I presented KickTOS: a Kickstart disk that boots the German Atari TOS 1.02 on an Amiga 1000, at the original memory address, with the Amiga hardware as protection. The Amiga 1000 running TOS got the joke name "Atari 1000". It was announced on amiga-news.de on 26 October and mentioned in Amitopia TV in November. KickTOS remained a technology demo. See [KickTOS](../projects/kicktos/).
 
 #### Deutsch
 
-KickTOS kombinierte Atari TOS 1.04 mit Amiga-spezifischen Anpassungen.
-
-Das Projekt nutzte die architektonischen Gemeinsamkeiten von Atari- und Amiga-Systemen, um eine alternative Boot-Umgebung zu schaffen.
+Am 25. Oktober 2008 stellte ich KickTOS vor: eine Kickstart-Diskette, die das deutsche Atari TOS 1.02 auf einem Amiga 1000 bootet, an der ursprünglichen Speicheradresse und mit der Amiga-Hardware als Schutz. Der Amiga 1000 mit TOS bekam den Scherznamen „Atari 1000“. Am 26. Oktober wurde es auf amiga-news.de gemeldet, im November erwähnte es Amitopia TV. KickTOS blieb eine Technologiedemo. Siehe [KickTOS](../projects/kicktos/).
 
 ### 2009 – MonitorSwitch and SwitchControl
 
@@ -225,11 +221,11 @@ On 7 February 2009, I received a prototype of the Indivision AGA for my Amiga 40
 
 #### Deutsch
 
-Am 7 Februar 2009 erhielt ich einen Prototyp des Indivision AGA für meinen Amiga 4000. Mit einer Radeon-Grafikkarte im selben Rechner standen mir plötzlich zwei hochwertige Bildquellen, aber nur ein Monitoreingang zur Verfügung. Das führte zum MonitorSwitch, einem Open-Source-Umschalter zwischen der nativen Amiga-Bildausgabe und einer RTG-Grafikkarte.
+Am 7. Februar 2009 erhielt ich einen Prototyp des Indivision AGA für meinen Amiga 4000. Mit einer Radeon-Grafikkarte im selben Rechner standen mir plötzlich zwei hochwertige Bildquellen, aber nur ein Monitoreingang zur Verfügung. Das führte zum MonitorSwitch, einem Open-Source-Umschalter zwischen der nativen Amiga-Bildausgabe und einer RTG-Grafikkarte.
 
-- 9 Mai 2009: erster Beitrag im A1K-Forum
+- 9. Mai 2009: erster Beitrag im A1K-Forum
 - Juni 2009: erster Prototyp, erster Test am 26. Juni
-- 13 Juli bis 26. August 2009: die Steuersoftware [SwitchControl](../projects/switchcontrol/): Testprogramm (13 Juli), Version 0.8 (15 August), Version 0.9 mit dem neuen `LoadView`-Patch (23 August), Version 1.0 (26 August)
+- 13. Juli bis 26. August 2009: die Steuersoftware [SwitchControl](../projects/switchcontrol/): Testprogramm (13. Juli), Version 0.8 (15. August), Version 0.9 mit dem neuen `LoadView`-Patch (23. August), Version 1.0 (26. August)
 - Oktober bis November 2009: Prototyp 2 mit Huckepack-Schaltmodul
 
 ### 2009 – Dual Screen Mode
@@ -270,8 +266,8 @@ Ein Aprilscherz von Chris Hodges, dem Entwickler des Amiga-USB-Stacks Poseidon, 
 
 #### Deutsch
 
-- 22 September 2010: Vorserie vorgestellt
-- 3 April 2011: finale Serienversion vorgestellt
+- 22. September 2010: Vorserie vorgestellt
+- 3. April 2011: finale Serienversion vorgestellt
 - September/Oktober 2011: Lötworkshop „VGA-Monitorswitch zum selberlöten“ im Magazin Amiga Future, Ausgaben 92 und 93
 
 ### 2012 – SuperPlus and Xtreme
@@ -286,7 +282,7 @@ It became an important Workbench accelerator: it is faster than the previous Sup
 
 ##### Deutsch
 
-SuperPlus (Version 40.5, 26 Januar 2012) führte die Entwicklung leistungsfähiger ECS- und AGA-Bildschirmmodi weiter.
+SuperPlus (Version 40.5, 26. Januar 2012) führte die Entwicklung leistungsfähiger ECS- und AGA-Bildschirmmodi weiter.
 
 Es wurde zu einem wichtigen Workbench-Beschleuniger: Es ist auf ECS und AGA schneller als frühere Super72-Lösungen, und auf ECS bietet es 16 statt 4 Farben.
 
@@ -300,7 +296,7 @@ It was developed with a version of the Indivision AGA Mk2 from icomp and was ano
 
 ##### Deutsch
 
-Xtreme (Version 40.5, 24 April 2012) erweiterte die Möglichkeiten moderner Amiga-Bildschirmmodi um Modi bis 1280×1024.
+Xtreme (Version 40.5, 24. April 2012) erweiterte die Möglichkeiten moderner Amiga-Bildschirmmodi um Modi bis 1280×1024.
 
 Es entstand mit einer Version des Indivision AGA Mk2 von icomp und war ein weiterer Schritt, die originale Amiga-Grafikhardware über ihre ursprünglichen Grenzen hinaus auszureizen.
 
@@ -315,9 +311,9 @@ Es entstand mit einer Version des Indivision AGA Mk2 von icomp und war ein weite
 
 #### Deutsch
 
-- 5 Februar 2012: SwitchHack (schaltet beim Booten von AmigaOS 4 einmal auf die Grafikkarte um)
-- 2013: MK2-Adapter (Entwurf im Januar, Platinen im Mai bestellt, am 25 Mai vorgestellt); SwitchControl 1.1d mit experimenteller DPMS-Unterstützung (15 August)
-- 2014: Radeon Switch, ein Aufsteckmodul für die Radeon (Layout ab Februar, Fotos am 27 August)
+- 5. Februar 2012: SwitchHack (schaltet beim Booten von AmigaOS 4 einmal auf die Grafikkarte um)
+- 2013: MK2-Adapter (Entwurf im Januar, Platinen im Mai bestellt, am 25. Mai vorgestellt); SwitchControl 1.1d mit experimenteller DPMS-Unterstützung (15. August)
+- 2014: Radeon Switch, ein Aufsteckmodul für die Radeon (Layout ab Februar, Fotos am 27. August)
 - Oktober 2015: MK2cr-Adapterkabel, CIA-Connector und der Entwurf eines Tristate-Switches
 
 ### April 2013 – NoFastMem
@@ -328,7 +324,7 @@ On 11 April 2013, a forum user asked how to switch off the Fast RAM of an A600 w
 
 #### Deutsch
 
-Am 11 April 2013 fragte ein Forumsnutzer, wie man das Fast RAM eines A600 mit A608 abschaltet, damit alte Spiele laufen. Am 13 April 2013 postete ich ein kleines Werkzeug, das verhindert, dass AutoConfig-Fast-RAM für einen Reset angemeldet wird. Der Nutzer testete es und meldete, dass es einwandfrei funktioniert. Siehe [NoFastMem](../projects/nofastmem/).
+Am 11. April 2013 fragte ein Forumsnutzer, wie man das Fast RAM eines A600 mit A608 abschaltet, damit alte Spiele laufen. Am 13. April 2013 postete ich ein kleines Werkzeug, das verhindert, dass AutoConfig-Fast-RAM für einen Reset angemeldet wird. Der Nutzer testete es und meldete, dass es einwandfrei funktioniert. Siehe [NoFastMem](../projects/nofastmem/).
 
 ### 2013 – The Protein turbo card in the Holzbrett
 
