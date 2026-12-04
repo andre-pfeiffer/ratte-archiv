@@ -11,7 +11,7 @@
 | **Project start / Projektbeginn** | 2009-05 |
 | **First release / Erste Veröffentlichung** | 2009-05-05 (version 1.0, source code in the A1K forum / Quelltext im A1K-Forum) |
 | **Latest version / Aktuelle Version** | 1.1 (2009-07-12) |
-| **Platform / Plattform** | Amiga 4000 with 68030 or 68EC030, Fast RAM, Ramsey revision G / Amiga 4000 mit 68030 oder 68EC030, Fast RAM, Ramsey-Revision G |
+| **Platform / Plattform** | Amiga 4000 with 68030 or 68EC030, Fast RAM, Ramsey revision G |
 | **Type / Art** | Software |
 | **Distribution / Verbreitung** | Source code in a thread of the A1K forum; archive with executable: *zu ergänzen / to be added* |
 | **License / Lizenz** | Open source, free to use / Open Source, frei verwendbar |
