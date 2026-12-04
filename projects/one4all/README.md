@@ -13,7 +13,7 @@
 | **Latest version / Aktuelle Version** | 1.1 (2009-07-12) |
 | **Platform / Plattform** | Amiga 4000 with 68030 or 68EC030, Fast RAM, Ramsey revision G |
 | **Type / Art** | Software |
-| **Distribution / Verbreitung** | Source code in a thread of the A1K forum; archive with executable: *zu ergänzen / to be added* |
+| **Distribution / Verbreitung** | Source code and executable |
 | **License / Lizenz** | Open source, free to use / Open Source, frei verwendbar |
 | **Related projects / Verwandte Projekte** | none / keine |
 
