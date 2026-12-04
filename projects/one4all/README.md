@@ -53,9 +53,7 @@ On 5 May 2009, shortly after midnight, I revealed the function. In the same thre
 
 That day the forum members also reviewed the code. karsten found that the routine copied only 256 bytes of the vector table instead of the 1 KB the comment promised. Other tips concerned code size and speed (for example a `dbra` loop and fewer single bit instructions); they are not part of version 1.1. Scrat asked why I did not use the Exec function `CacheControl()`. My answer was that the VBR has no system function either, so it has to be set directly, and the cache bits are easier to explain that way. I also kept the all-or-nothing design on purpose, without partial functions (see below).
 
-In the same post I also mentioned that I did not intend to build FastROM into it, but that I was planning an MMU rekick.
-
-On 12 July 2009 I posted the corrected version 1.1 (12.07.09) in the same thread, for the A4000 with 68030 only.
+On 12 July 2009 I posted the corrected version 1.1 (12.07.09) in the same thread.
 
 <!-- TODO: Gab es spätere Versionen außerhalb des Threads? Seiten 1 und 2 des Threads (threads/15871) wurden nicht gesichtet: Thread-Eröffnung und eventuelle frühere Erwähnungen fehlen. -->
 
@@ -110,7 +108,6 @@ One4All is started like any other command. The source takes no parameters.
 - Without Fast RAM, nothing is changed.
 - Slow memory modules and individual Zorro expansions may have problems with the faster settings (my remark in the forum; no list of affected cards).
 - Version 1.0 copied only 256 bytes of the vector table (fixed in 1.1).
-- FastROM is not part of it.
 
 ### Version History
 
@@ -154,9 +151,7 @@ Am 5. Mai 2009, kurz nach Mitternacht, habe ich die Funktion aufgelöst. Im selb
 
 An diesem Tag haben die Forumsmitglieder auch den Code durchgesehen. karsten fand, dass die Routine nur 256 Byte der Vektortabelle kopierte, statt des 1 KB, das der Kommentar versprach. Andere Tipps betrafen Größe und Geschwindigkeit des Codes (zum Beispiel eine `dbra`-Schleife und weniger einzelne Bit-Befehle); sie sind nicht Teil der Version 1.1. Scrat fragte, warum ich nicht die Exec-Funktion `CacheControl()` verwende. Meine Antwort: Auch das VBR hat keine Systemfunktion und muss direkt gesetzt werden, und die Cache-Bits lassen sich so besser erklären. Das Alles-oder-nichts-Prinzip habe ich ebenfalls bewusst beibehalten, ohne Teilfunktionen (siehe unten).
 
-Im selben Beitrag erwähnte ich noch, dass ich kein FastROM einbauen wollte, aber einen MMU-Rekick plante.
-
-Am 12. Juli 2009 habe ich im selben Thread die korrigierte Version 1.1 (12.07.09) gepostet, nur für den A4000 mit 68030.
+Am 12. Juli 2009 habe ich im selben Thread die korrigierte Version 1.1 (12.07.09) gepostet.
 
 ### Technische Beschreibung
 
@@ -203,7 +198,6 @@ One4All wird wie jeder andere Befehl gestartet. Der Quelltext nimmt keine Parame
 - Ohne Fast RAM wird nichts verändert.
 - Langsame Speicherriegel und einzelne Zorro-Erweiterungen können mit den schnelleren Einstellungen Probleme haben (meine Bemerkung im Forum; keine Liste betroffener Karten).
 - Version 1.0 kopierte nur 256 Byte der Vektortabelle (in 1.1 behoben).
-- FastROM ist nicht enthalten.
 
 ### Versionsgeschichte
 
@@ -235,8 +229,13 @@ One4All wird wie jeder andere Befehl gestartet. Der Quelltext nimmt keine Parame
 
 ## References / Quellen
 
-- A1K forum, thread "Rückkehr zum Amiga-Coding - Need Resources", page 3 (posts from 2009-04-17 to 2009-05-05, including the source code of 2009-05-03 and version 1.0 of 2009-05-05): <https://www.a1k.org/forum/index.php?threads/15871/page-3>
-- A1K forum, same thread, page 4 (posts from 2009-05-05 to 2009-07-12, including version 1.1 of 2009-07-12): <https://www.a1k.org/forum/index.php?threads/15871/page-4>
+- A1K forum, thread "Rückkehr zum Amiga-Coding - Need Resources", page 3 (posts from 2009-04-17 to 2009-05-05, including the source code of 2009-05-03 and version 1.0 of 2009-05-05): 
+
+<https://www.a1k.org/forum/index.php?threads/15871/page-3>
+
+- A1K forum, same thread, page 4 (posts from 2009-05-05 to 2009-07-12, including version 1.1 of 2009-07-12): 
+
+<https://www.a1k.org/forum/index.php?threads/15871/page-4>
 
 <!-- TODO: Die Links wurden nicht geprüft; die Seiten lagen als gespeicherter Text vor. Seiten 1 und 2 des Threads fehlen. -->
 
