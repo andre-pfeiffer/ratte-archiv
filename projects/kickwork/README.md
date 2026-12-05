@@ -1435,21 +1435,21 @@ L121:
 
 ## References / Quellen
 
-- A1K forum, announcement thread "…ich sitze hier und rubbel mir einen… YEAH!!!", 2008-05-26 to 2008-06-16: 
+- A1K forum, announcement thread, 2008-05-26 to 2008-06-16: 
 
 <https://www.a1k.org/forum/index.php?threads/10963/>
 
 - YouTube, video "A1000 KICKWORK 3.1": 
 
-<https://www.youtube.com/watch?v=GSl5rkeleRQ> (link provided by the author, not checked)
+<https://www.youtube.com/watch?v=GSl5rkeleRQ>
 
-- Amiga.org forum, thread "KickWork", replies #1 to #68 on 5 pages, 2007-11-27 to 2012-09-01 (Wayback Machine snapshot of page 4 of 2019-09-16): 
+- Amiga.org forum, thread "KickWork", 2007-11-27 to 2012-09-01 (Wayback Machine): 
 
-<https://web.archive.org/web/20190916225144/https://forum.amiga.org/index.php?topic=32883.45> (all five pages read from copies saved by the author; link not checked)
+<https://web.archive.org/web/20190916225144/https://forum.amiga.org/index.php?topic=32883.45>
 
 - Source of `mkkickwork` by Piru: 
 
-<https://sintonen.fi/src/mkkickwork/> (link provided by the author, not checked)
+<https://sintonen.fi/src/mkkickwork/>
 
 *Die Links wurden nicht geprüft; die Forenthreads wurden aus den vom Autor gespeicherten Seiten gelesen (alle Threads vollständig). / The links were not checked; the forum threads were read from the pages saved by the author (all threads complete).*
 
