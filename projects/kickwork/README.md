@@ -268,7 +268,9 @@ Bleibt der Bildschirm rot und blinkt die Power-LED, stimmt etwas nicht (wahrsche
 
 ### Photos / Fotos
 
-No photos or screenshots are available here; the boot phases can be watched in a video: [A1000 KICKWORK 3.1](https://www.youtube.com/watch?v=GSl5rkeleRQ) (YouTube). / Hier gibt es keine Fotos oder Screenshots; die Bootphasen lassen sich in einem Video ansehen: [A1000 KICKWORK 3.1](https://www.youtube.com/watch?v=GSl5rkeleRQ) (YouTube).
+No photos or screenshots are available here; the boot phases can be watched in a video: 
+
+[A1000 KICKWORK 3.1](https://www.youtube.com/watch?v=GSl5rkeleRQ) (YouTube)
 
 ### Documents / Dokumente
 
