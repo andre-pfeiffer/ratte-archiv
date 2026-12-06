@@ -347,15 +347,6 @@ GBreak von der Shell oder von der Workbench aus starten. Es braucht keine Parame
 
 ## Downloads
 
-| File / Datei | Version | Date / Datum | Notes / Hinweise |
-|---|---|---|---|
-| [gbreak_1.1.s](src/gbreak_1.1.s) | 1.1 | 2026-12 | Corrected version, not assembled or tested / Korrigierte Fassung, nicht assembliert und nicht getestet |
-| [gbreak_1.0.s](src/gbreak_1.0.s) | 1.0 | 2026-10-17 | Code unchanged, designations corrected, known problems listed in the header / Code unverändert, Bezeichnungen korrigiert, bekannte Probleme im Kopf |
-| [gbreak_0.9.s](src/gbreak_0.9.s) | 0.9 | 2015-01-21 | Code unchanged, comments corrected / Code unverändert, Kommentare korrigiert |
-| Executable / Ausführbare Datei | *zu ergänzen / to be added* | *zu ergänzen / to be added* | *zu ergänzen / to be added* |
-
-<!-- TODO: Ausführbare Datei: Autor reicht sie nach (Version und Datum eintragen). Die Dateien 0.9 und 1.0 sind UTF-8 mit den ursprünglichen deutschen Kommentaren; die Originale waren vermutlich ISO-8859-1, Einrückung kann abweichen. -->
-
 ### Source code / Quelltext
 
 The three versions are also available as files in the folder `src/`. / Die drei Versionen liegen auch als Dateien im Ordner `src/`.
