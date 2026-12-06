@@ -290,6 +290,8 @@ Alles ist frei nutzbar. Ich übernehme keine Haftung für Schäden.
 
 ## Downloads
 
+
+
 ---
 
 ## References / Quellen
@@ -297,10 +299,6 @@ Alles ist frei nutzbar. Ich übernehme keine Haftung für Schäden.
 - A1K forum, "THE AMITHLON-GUIDE", thread by Ratte, first post 2006-02-26: 
 
 <https://www.a1k.org/forum/index.php?threads/7054/>
-
-- Amiga Future issue 60 (May 2006), pages 34 and 35 (links from the forum thread): 
-
-<http://www.amigafuture.de/kb.php?mode=article&k=1495&start=0&page_num=34> and <http://www.amigafuture.de/kb.php?mode=article&k=1495&start=0&page_num=35>
 
 - Amiga Future article database, "Amithlon Installation": 
 
