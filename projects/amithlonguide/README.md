@@ -290,8 +290,6 @@ Alles ist frei nutzbar. Ich übernehme keine Haftung für Schäden.
 
 ## Downloads
 
-
-
 ---
 
 ## References / Quellen
