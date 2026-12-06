@@ -74,7 +74,7 @@ The method has two steps.
 - Daylight; the treatment of the front took one day in the garden in sunshine, as far as I remember
 - Melamine foam (Schmutzradierer)
 
-### Installation and Usage
+### Usage
 
 1. Bleach the front panel with Retr0bright (in this case done by Slash, one day in sunshine).
 2. Treat blotchy areas after the bleaching with melamine foam.
@@ -148,7 +148,7 @@ Die Methode hat zwei Schritte.
 - Tageslicht; die Behandlung der Front dauerte soweit ich mich erinnere einen Tag im Garten bei Sonnenschein
 - Melaminschaum (Schmutzradierer)
 
-### Installation und Verwendung
+### Verwendung
 
 1. Frontblende mit Retr0bright bleichen (hier durch Slash, einen Tag bei Sonnenschein).
 2. Fleckige Stellen nach dem Bleichen mit Melaminschaum behandeln.
