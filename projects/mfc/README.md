@@ -172,11 +172,11 @@ Die Methode hat zwei Schritte.
 
 ### Photos / Fotos
 
-![Alexco's A4000 before the treatment, front yellowed (2014) / Alexcos A4000 vor der Behandlung, Front vergilbt (2014)](images/a4000-before-2014-09.jpg)
+![Alexco's A4000 before the treatment, front yellowed (2014) / Alexcos A4000 vor der Behandlung, Front vergilbt (2014)](../../photos/mfc/a4000-before-2014-09.jpg)
 
 *Alexco's A4000 before the treatment, front yellowed; photo from the A1K forum thread, post #1, 2014-09-18. / Alexcos A4000 vor der Behandlung, Front vergilbt; Foto aus dem A1K-Forenthread, Beitrag #1, 2014-09-18.*
 
-![Alexco's A4000 after the treatment, evenly white (2014) / Alexcos A4000 nach der Behandlung, gleichmäßig weiß (2014)](images/a4000-after-2014-11.jpg)
+![Alexco's A4000 after the treatment, evenly white (2014) / Alexcos A4000 nach der Behandlung, gleichmäßig weiß (2014)](../../photos/mfc/a4000-after-2014-11.jpg)
 
 *The same machine after the treatment; photo from the A1K forum thread, post #21, 2014-11-17. / Derselbe Rechner nach der Behandlung; Foto aus dem A1K-Forenthread, Beitrag #21, 2014-11-17.*
 
