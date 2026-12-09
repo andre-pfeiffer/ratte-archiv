@@ -524,7 +524,7 @@ Version:
 
 | File / Datei | Version | Date / Datum | Source / Quelle |
 |---|---|---|---|
-| [ApolloFix.pdf](https://www.a1k.org/forum/index.php?attachments/69517/) | 1.0 | 2013-05-26 | A1K forum attachment; not a PDF, remove the `.pdf` ending / A1K-Forum-Anhang; kein PDF, die Endung `.pdf` entfernen |
+| [ApolloFix](https://www.a1k.org/forum/index.php?attachments/69517/) | 1.0 | 2013-05-26 | A1K forum attachment / A1K-Forum-Anhang |
 
 Of version 1.2, I only have the source code (see Source Code), no binary. / Von Version 1.2 habe ich nur den Quelltext (siehe Quelltext), kein Binary.
 
