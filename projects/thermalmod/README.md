@@ -28,7 +28,7 @@
 
 Thermal Mod is the name I give to all cooling measures in my Amiga 4000. The machine is densely equipped, and the combination of the Mediator PCI bridge and the Radeon graphics card produces noticeable heat. The A4000 has no real cooling concept of its own, and the Zorro slots lie sheltered from any airflow.
 
-Over several years I added fans and holders. In March 2011 I overhauled the power supply and gave the 68060 processor an active cooler, where it had had no cooling before. In 2012 I reworked the whole cooling once more. The two most important parts are the yellow fan at the expansion port, which means the area of the plug-in cards at the expansion slots, and the overhauled power supply. Both improved the airflow in the case, and the temperatures I measured during operation fell clearly.
+Over several years I added fans and holders. In March 2011 I overhauled the power supply and gave the 68060 processor an active cooler, where it had had no cooling before. In 2012 I reworked the whole cooling once more. The two most important parts are the yellow fan at the expansion port, which means the area of the plug-in cards at the expansion slots, and the overhauled power supply. Both improved the airflow in the case, and the temperatures I measured during operation fell clearly. Today the Amiga 4000 has three fans: one in the power supply, one on the CPU and the yellow one at the expansion port. In addition, the MACH chips of the Apollo card carry passive heatsinks.
 
 ### Why it was made
 
@@ -53,19 +53,18 @@ In July 2009, after I had fitted the Mediator and the Radeon, the machine produc
 **2012.** I reworked the whole cooling of the Amiga 4000 once more. The yellow expansion-port fan and the power supply I had overhauled in 2011 were the most important parts. Both improved the airflow in the case.
 
 **3 June 2012.** The showcase thread in the A1K forum was closed and continued in a new thread for the machine with the 68060 at 100 MHz.
-<!-- TODO: Fortsetzungsthread "A4000D/060 - 100 MHz (Ratte)" als Quelle prüfen; dort steht vermutlich der Stand nach dem Umbau. -->
 
 ### Technical Description
 
 **Expansion-port fan.** A 60 mm Cooler Master fan (marked cm12v) stands upright on the side facing the expansion ports, mounted on the L-shaped DIY holder. It blows toward the card slots, which means into the area of the plug-in cards. It runs on 12 V taken from the power supply. The holder is an L-shaped piece of wood, painted yellow, with sheet-metal fixings. The 6 mm holes in it are for mounting the fan. Its job is to improve the airflow in the slot area, which lies sheltered from the wind in the original case.
 
 **Power supply (March 2011).** I disassembled the power supply completely and cleaned it. The old fan was a loud, poor MaxFlow 8025D1 (12 V, 0.16 A, 80 mm). I replaced it with an Akasa fan of the same size (80 mm). I can no longer read the model of the Akasa fan; it may be a DFS8025L12, but I am not certain. The result is more airflow at lower noise.
-<!-- TODO: Modell des Netzteils (Gerät) ergänzen; Modell des neuen Lüfters unsicher (DFS8025L12?). -->
 
 **Processor cooling (March 2011).** The 68060 processor received an active cooler: a small fan with a heatsink, similar to those on the Pentium 1, glued onto the CPU. Before that it had no cooling.
 
+**Apollo MACH chips.** The three MACH chips of the Apollo 4060 card carry passive heatsinks (cooling fins). In July 2016 I listed cooling as the sixth of my conditions for running the Apollo 4060 at 100 MHz ("for my conscience"). The other conditions were good RAM, a 68060 of the last mask, a tolerant mainboard, MACH chips of the right type and the modified voltage regulator. More about this in [Apollo 4060 Overclocking](../apollo4060oc/).
+
 **Measurements.** I measured temperatures during operation, and the machine became clearly cooler. I no longer have the values.
-<!-- TODO: Falls Messwerte oder Angaben, was und wo gemessen wurde, wiederauffindbar sind, ergänzen. -->
 
 ### Features
 
@@ -73,6 +72,8 @@ In July 2009, after I had fitted the Mediator and the Radeon, the machine produc
 - Yellow expansion-port fan in the area of the plug-in cards
 - Overhauled power supply with a quieter, more efficient fan
 - Active cooler for the 68060 processor, which had no cooling before
+- Passive heatsinks on the three MACH chips of the Apollo card
+- Three fans in total: power supply, CPU and expansion port
 - Better airflow in the case, clearly lower temperatures in operation
 - Self-built holders from wood and galvanized steel sheet
 
@@ -85,7 +86,7 @@ In July 2009, after I had fitted the Mediator and the Radeon, the machine produc
 ### Known Limitations
 
 - The measured temperatures were not saved, so there are no before-and-after values.
-- The types of the earlier 60 mm fans and the model of the power supply are not documented, and the model of the new power supply fan can no longer be read.
+- The types of the earlier 60 mm fans and the model of the power supply are not documented, and the model of the new power supply fan can no longer be read. The same applies to the date and type of the passive heatsinks on the MACH chips.
 - This page describes what I did. It is not a step-by-step building guide.
 
 ---
@@ -96,7 +97,7 @@ In July 2009, after I had fitted the Mediator and the Radeon, the machine produc
 
 Thermal Mod nenne ich alle Kühlungsmaßnahmen in meinem Amiga 4000. Der Rechner ist dicht bestückt, und die Kombination aus Mediator-PCI-Bridge und Radeon-Grafikkarte erzeugt spürbar Wärme. Der A4000 hat kein eigenes brauchbares Kühlkonzept, und die Zorro-Slots liegen windgeschützt.
 
-Über mehrere Jahre habe ich Lüfter und Halterungen ergänzt. Im März 2011 habe ich das Netzteil überarbeitet und der 68060-CPU einen aktiven Kühler gegeben, wo sie vorher ohne Kühlung lief. 2012 habe ich die gesamte Kühlung noch einmal überarbeitet. Die beiden wichtigsten Teile sind der gelbe Lüfter am Expansionport, gemeint ist der Bereich der Steckkarten bei den Erweiterungssteckplätzen, und das überarbeitete Netzteil. Beides hat den Luftstrom im Gehäuse verbessert, und die im Betrieb gemessenen Temperaturen sanken deutlich.
+Über mehrere Jahre habe ich Lüfter und Halterungen ergänzt. Im März 2011 habe ich das Netzteil überarbeitet und der 68060-CPU einen aktiven Kühler gegeben, wo sie vorher ohne Kühlung lief. 2012 habe ich die gesamte Kühlung noch einmal überarbeitet. Die beiden wichtigsten Teile sind der gelbe Lüfter am Expansionport, gemeint ist der Bereich der Steckkarten bei den Erweiterungssteckplätzen, und das überarbeitete Netzteil. Beides hat den Luftstrom im Gehäuse verbessert, und die im Betrieb gemessenen Temperaturen sanken deutlich. Heute hat der Amiga 4000 drei Lüfter: einen im Netzteil, einen auf der CPU und den gelben am Expansionport. Zusätzlich tragen die MACH-Chips der Apollo-Karte passive Kühlrippen.
 
 ### Warum es entstand
 
@@ -121,19 +122,18 @@ Im Juli 2009, nachdem ich Mediator und Radeon eingebaut hatte, erzeugte der Rech
 **2012.** Ich habe die gesamte Kühlung des Amiga 4000 noch einmal überarbeitet. Der gelbe Expansionport-Lüfter und das 2011 überarbeitete Netzteil waren die wichtigsten Teile. Beides hat den Luftstrom im Gehäuse verbessert.
 
 **3. Juni 2012.** Der Showroom-Thread im A1K-Forum wurde geschlossen und in einem neuen Thread für den Rechner mit der 68060 bei 100 MHz fortgesetzt.
-<!-- TODO: Fortsetzungsthread "A4000D/060 - 100 MHz (Ratte)" als Quelle prüfen; dort steht vermutlich der Stand nach dem Umbau. -->
 
 ### Technische Beschreibung
 
 **Expansionport-Lüfter.** Ein 60-mm-Lüfter von Cooler Master (Aufdruck cm12v) steht hochkant an der Seite zu den Expansionports, montiert an der L-förmigen Halterung zum Selbstbauen. Er bläst Richtung Steckplätze, also in den Bereich der Steckkarten. Er läuft mit 12 V aus dem Netzteil. Der Halter ist ein L-förmiges Stück Holz, gelb lackiert, mit Befestigungen aus Blech. Die 6-mm-Bohrungen darin dienen der Montage des Lüfters. Er soll den Luftstrom im Slotbereich verbessern, der im Originalgehäuse windgeschützt liegt.
 
 **Netzteil (März 2011).** Ich habe das Netzteil komplett zerlegt und gereinigt. Der alte Lüfter war ein lauter, schlechter MaxFlow 8025D1 (12 V, 0,16 A, 80 mm). Ich habe ihn gegen einen Akasa-Lüfter gleicher Baugröße (80 mm) getauscht. Das Modell des Akasa-Lüfters kann ich nicht mehr lesen, vielleicht ist es ein DFS8025L12, sicher bin ich nicht. Das Ergebnis ist mehr Luftstrom bei geringerer Lautstärke.
-<!-- TODO: Modell des Netzteils (Gerät) ergänzen; Modell des neuen Lüfters unsicher (DFS8025L12?). -->
 
 **Prozessorkühlung (März 2011).** Die 68060-CPU bekam einen aktiven Kühler: ein kleiner Lüfter mit Kühlkörper, ähnlich wie beim Pentium 1, auf die CPU aufgeklebt. Vorher hatte sie keine Kühlung.
 
+**Apollo-MACH-Chips.** Die drei MACH-Chips der Apollo-4060-Karte tragen passive Kühlrippen. Im Juli 2016 habe ich Kühlung als sechste meiner Bedingungen genannt, um die Apollo 4060 mit 100 MHz zu betreiben („fürs Gewissen“). Die anderen Bedingungen waren gute RAMs, eine 68060 der letzten Maske, ein toleranter Rechner, MACH-Chips vom richtigen Typ und der modifizierte Spannungsregler. Mehr dazu bei [Apollo 4060 Overclocking](../apollo4060oc/).
+
 **Messungen.** Ich habe im Betrieb Temperaturen gemessen, und der Rechner wurde deutlich kühler. Die Werte habe ich nicht mehr.
-<!-- TODO: Falls Messwerte oder Angaben, was und wo gemessen wurde, wiederauffindbar sind, ergänzen. -->
 
 ### Funktionen
 
@@ -141,6 +141,8 @@ Im Juli 2009, nachdem ich Mediator und Radeon eingebaut hatte, erzeugte der Rech
 - Gelber Expansionport-Lüfter im Bereich der Steckkarten
 - Überarbeitetes Netzteil mit leiserem, effizienterem Lüfter
 - Aktiver Kühler für die 68060-CPU, die vorher ungekühlt war
+- Passive Kühlrippen auf den drei MACH-Chips der Apollo-Karte
+- Insgesamt drei Lüfter: Netzteil, CPU und Expansionport
 - Besserer Luftstrom im Gehäuse, im Betrieb deutlich niedrigere Temperaturen
 - Selbst gebaute Halterungen aus Holz und verzinktem Stahlblech
 
@@ -153,7 +155,7 @@ Im Juli 2009, nachdem ich Mediator und Radeon eingebaut hatte, erzeugte der Rech
 ### Bekannte Einschränkungen
 
 - Die gemessenen Temperaturen wurden nicht gespeichert, es gibt also keine Werte vorher und nachher.
-- Die Typen der früheren 60-mm-Lüfter und das Modell des Netzteils sind nicht dokumentiert, und das Modell des neuen Netzteillüfters ist nicht mehr lesbar.
+- Die Typen der früheren 60-mm-Lüfter und das Modell des Netzteils sind nicht dokumentiert, und das Modell des neuen Netzteillüfters ist nicht mehr lesbar. Dasselbe gilt für Datum und Typ der passiven Kühlrippen auf den MACH-Chips.
 - Diese Seite beschreibt, was ich gemacht habe. Sie ist keine Bauanleitung Schritt für Schritt.
 
 ---
@@ -166,13 +168,14 @@ Im Juli 2009, nachdem ich Mediator und Radeon eingebaut hatte, erzeugte der Rech
 - Gelber Expansionport-Lüfter im geöffneten A4000 (2012). Im Forum ist nur eine kleine Vorschau (IMG_8137) sichtbar, das Original wird gebraucht.
 - Netzteil zerlegt und gereinigt, alter und neuer Lüfter im Vergleich.
 - Aktiver Kühler auf der 68060.
+- Passive Kühlrippen auf den MACH-Chips der Apollo.
 - Optional: Gesamtansicht der Kühlung im Gehäuse. -->
 
 ---
 
 ## References / Quellen
 
-- A1K forum, showcase thread "A4000D - Blizzard4030 - Cybervision64 4MB (Ratte)"
+- A1K forum, showcase thread "A4000D - Blizzard4030 - Cybervision64 4MB (Ratte)", 
 
 <https://www.a1k.org/forum/index.php?threads/11780/>
 
@@ -203,9 +206,15 @@ Im Juli 2009, nachdem ich Mediator und Radeon eingebaut hatte, erzeugte der Rech
   - Post #148, 2012-06-03, thread closed: 
   
   <https://www.a1k.org/forum/index.php?threads/11780/post-523907>
+  
+- A1K forum, continuation thread "A4oooD/o6o - 1oo MHz (Ratte)", 
 
+<https://www.a1k.org/forum/index.php?threads/32293/>
 
-<!-- TODO: Links nicht geprüft. a1k.org konnte nicht geöffnet werden, der Inhalt stammt aus den gespeicherten Seiten 1 bis 8 des Threads. -->
+  - Post #75, 2016-07-17, conditions for 100 MHz including cooling: 
+  
+  <https://www.a1k.org/forum/index.php?threads/32293/post-962515>
+
 
 ---
 
