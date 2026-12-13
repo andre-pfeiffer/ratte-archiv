@@ -1,55 +1,238 @@
-# Custom Kickstart bootscreen
+# romboot.library / Patch set for custom boot screens in homebrew Amiga Kickstart ROMs
 
-## Overview / Übersicht
+> **EN:** romboot.library is a patch set for Amiga 68k homebrew Kickstart ROM images. It builds replacement `romboot` modules with alternative boot screens: the checkmark (also with a blue background) and the Boing Ball in an old-style 2D and a new-style 3D version.
+>
+> **DE:** romboot.library ist ein Patchsatz für selbst gebaute Kickstart-ROM-Images (Homebrew) des Amiga mit 68k-Prozessor. Er erzeugt Ersatzmodule `romboot` mit alternativen Startbildschirmen: dem Häkchen (auch mit blauem Hintergrund) sowie dem Boing Ball in einer alten 2D- und einer neuen 3D-Fassung.
 
-> 🚧 **This page is currently under construction.**  
-> 🚧 **Diese Seite befindet sich derzeit im Aufbau.**
+## Release Information / Eckdaten
 
-## English
+| | |
+|---|---|
+| **Project start / Projektbeginn** | 2013-07 |
+| **First release / Erste Veröffentlichung** | 2013-08-31 (Aminet) |
+| **Latest version / Aktuelle Version** | 44.3fixed (2013-08-31) |
+| **Platform / Plattform** | Amiga (m68k), AmigaOS 3.x; homebrew ROM files built with Remus/RomSplit |
+| **Type / Art** | Software (patch set / Patchsatz) |
+| **Status** | Completed / Abgeschlossen |
+| **Distribution / Verbreitung** | Aminet (util/boot) |
+| **License / Lizenz** | Freely distributable, as it is a patch; the included `spatch` (Copyright © 1992 SAS Institute, Inc.) may be passed on, too / Frei verteilbar, da es ein Patch ist; das enthaltene `spatch` (Copyright © 1992 SAS Institute, Inc.) darf ebenfalls weitergegeben werden |
+| **Related projects / Verwandte Projekte** | [Kickstart 3.9](../kickstart3x/) · [icon.library 45.5](../icon/) · [KickWork](../kickwork/) · [TwinKick](../twinkick/) |
 
-In this section I document the history and technical details of this project.
+<!-- TODO: In projects/README.md den Projektbeginn von romboot.library von 2013-08 auf 2013-07 ändern. -->
 
-I describe the original idea, the motivation behind the development, the challenges I encountered and the solutions I created.
-
-## Deutsch
-
-In diesem Bereich dokumentiere ich die Geschichte und die technischen Details dieses Projekts.
-
-Ich beschreibe die ursprüngliche Idee, die Motivation hinter der Entwicklung, die Herausforderungen und die Lösungen, die ich entwickelt habe.
-
-
-## History / Geschichte
-
-## English
-
-Background information about the creation and evolution of this project.
-
-## Deutsch
-
-Hintergrundinformationen zur Entstehung und Entwicklung dieses Projekts.
-
-
-## Technical Details / Technische Details
+---
 
 ## English
 
-Technical documentation, explanations, design decisions and implementation details.
+### Overview
+
+Since Kickstart 2.0 the power-on screen shows the coloured checkmark. The Kickstart ROM contains the module `romboot.library`, which is responsible for this boot screen. Homebrew ROM files, which are built with Remus/RomSplit from the parts of an original Kickstart, normally carry the original module with them. romboot.library is a replacement for it: a set of patches that turns the original module into several alternative versions. You pick the version you like best and use it when you assemble your own ROM file.
+
+The archive builds seven modules: the classic checkmark in three variants, the old-style 2D Boing Ball in two variants and the new-style 3D Boing Ball in two variants.
+
+### Why it was made
+
+There was no bigger plan behind it. It came about, in my own words, only because I could do it.
+
+### Background
+
+With the sale of Amiga to Escom, a new ROM was supposed to show the Boing Ball instead of the checkmark. An internal developer message at Amiga contained a Kickstart screen with the Boing Ball. I took the Boing Ball data over into romboot.library, and that completed the 2D version on 3 July 2013. Later I reworked the ball in perspective into a 3D version (29 August 2013).
+
+### Project History
+
+The readme lists three generations of the boot screen. V40.1 is the Commodore V40.xx ROM, V43.1 is the ESCOM AG "Walker" ROM and V44.0 is the Amiga Inc. developer preview. The archive does not build a V43.1 module.
+
+On 3 July 2013 I finished the 2D version with the Boing Ball. The same day is given in the readme for two modified checkmark modules: one with a corrected version number (40.068 became 40.68) and one with a blue background. On 29 August 2013 followed the 3D version. In it the ball looks more three-dimensional, and the drive and the disk are drawn in more detail. In addition I designed a version with an SD card for the Minimig. The 2D version was only released together with the 3D version, on Aminet on 31 August 2013 (listed there as 44.3fixed). It is part of the archive only for completeness. My first upload, version 44.3, contained an error. I replaced it with 44.3fixed after an hour or two, so quickly that the old version had no downloads.
+
+The "fixed" in the version name refers to that error, a compatibility problem. I had compared the patches against an original `romboot` module. The module generated by the RomSplit of Doobrey differed slightly from it: it contained only hunks and no code, so the patch tool `spatch` could not rebuild the new custom modules from it. The release works with the output of the latest RomSplit of that time. For completeness it also produces a full-size `romboot40_1`.
+
+<!-- TODO: Optional: Persönliche Erinnerungen ergänzen (Reaktionen, wer es benutzt hat). -->
+
+### Technical Description
+
+The archive contains the batch file `patch.bat`, the patch files `rb40_1.pch` to `rb44_3.pch` and the patch tool `spatch`. The module itself is not part of the archive: you supply it from your own ROM split.
+
+`spatch` (Copyright © 1992 SAS Institute, Inc.) is part of the SAS/C distribution. It updates an old version of a program to a better one. All it needs is the `spatch` executable and a patch file (`.pch`) created by the developer of the updated software. The manufacturer developed it specifically for distribution in patch archives, so it may be passed on.
+
+The module dates are taken from the readme.
+
+| Result | Module date | Description |
+|---|---|---|
+| `romboot40_1` | 1993-03-08 | Checkmark, original version (40.0xx) |
+| `romboot40_2` | 2013-07-03 | Checkmark with version fix (40.068 → 40.68) |
+| `romboot40_3` | 2013-07-03 | Checkmark with version fix and blue background |
+| `romboot44_0` | 1998-02-19 | Old-style 2D Boing Ball (Amiga Inc. preview) |
+| `romboot44_1` | 2013-07-03 | Old-style 2D Boing Ball, sprite colour fixed |
+| `romboot44_2` | 2013-08-29 | New-style 3D Boing Ball, with SD card (for the Minimig) |
+| `romboot44_3` | 2013-08-29 | New-style 3D Boing Ball, with disk |
+
+
+### Features
+
+- Seven `romboot` variants from one source module
+- Checkmark with corrected version number (40.68) and with blue background
+- Old-style 2D Boing Ball with corrected sprite colours
+- New-style 3D Boing Ball with a more plastic ball and a more detailed drive and disk
+- A version with an SD card for the Minimig
+- Works with the output of the latest Remus/RomSplit of that time
+- Produces a full-size `romboot40_1`
+
+### Requirements
+
+- A homebrew ROM file project built with Remus/RomSplit
+- The file `romboot_40.1`, generated by Remus/RomSplit from your own Kickstart
+- Kickstart 3.1 as the source of the original module (the "Requires" line on Aminet names Kick3.1)
+- A way to run the batch file `patch.bat` (AmigaDOS `execute`)
+
+### Installation and Usage
+
+1. Copy your latest `romboot_40.1` file (generated by Remus/RomSplit) into the `romboot` directory of the archive.
+2. Start the patch script:
+
+```
+execute patch.bat
+```
+
+3. The result is the set of modules `romboot40_1` to `romboot44_3`.
+4. Use the module you prefer when you build your homebrew ROM file.
+
+### Known Limitations
+
+- The patches work on the `romboot` module of your own ROM split. They are not a ready-made ROM.
+- The archive is tied to the output of the RomSplit version of 2013. How older or newer versions behave: *zu ergänzen / to be added*.
+- The patch is unofficial. See the notes below.
+
+### Version History
+
+| Version | Date | Notes |
+|---------|------|-------|
+| 44.3 | 2013-08-31 *(date of 44.3fixed)* | First upload with an error, replaced by 44.3fixed after an hour or two; it had no downloads |
+| 44.3fixed | 2013-08-31 | 3D version, works with the latest RomSplit output, produces a full-size `romboot40_1`; the 2D version is included for completeness |
+
+---
 
 ## Deutsch
 
-Technische Dokumentation, Erklärungen, Designentscheidungen und Details zur Umsetzung.
+### Übersicht
+
+Seit Kickstart 2.0 zeigt das Einschaltbild den farbigen Haken (Checkmark). Das Kickstart-ROM enthält das Modul `romboot.library`, das für diesen Startbildschirm zuständig ist. Selbst gebaute ROM-Dateien (Homebrew), die mit Remus/RomSplit aus den Teilen eines originalen Kickstarts zusammengesetzt werden, tragen normalerweise das Originalmodul mit sich. romboot.library ist ein Ersatz dafür: ein Satz von Patches, der aus dem Originalmodul mehrere alternative Fassungen erzeugt. Man wählt die gewünschte Fassung und verwendet sie beim Zusammenbau der eigenen ROM-Datei.
+
+Das Archiv erzeugt sieben Module: das klassische Häkchen in drei Varianten, den Boing Ball im alten 2D-Stil in zwei Varianten und den Boing Ball im neuen 3D-Stil in zwei Varianten.
+
+### Warum es entstand
+
+Einen größeren Plan gab es nicht. Es ist, in meinen eigenen Worten, eigentlich nur entstanden, weil ich es konnte.
+
+### Hintergrund
+
+Mit dem Verkauf von Amiga an Escom sollte ein neues ROM statt des Häkchens den Boing Ball zeigen. In einer internen Entwicklernachricht bei Amiga war ein Kickstart-Bild mit dem Boing Ball enthalten. Die Daten des Boing Balls habe ich in die romboot.library übernommen, und damit war am 3. Juli 2013 die 2D-Fassung fertig. Später habe ich den Ball perspektivisch zu einer 3D-Fassung umgestaltet (29. August 2013).
+
+### Projektgeschichte
+
+Das Readme nennt drei Generationen des Startbildschirms. V40.1 ist das Commodore-ROM V40.xx, V43.1 das „Walker“-ROM der ESCOM AG und V44.0 die Entwicklervorschau von Amiga Inc. Ein Modul V43.1 erzeugt das Archiv nicht.
+
+Am 3. Juli 2013 war die 2D-Fassung mit dem Boing Ball fertig. Denselben Tag nennt das Readme für zwei veränderte Häkchen-Module: eines mit korrigierter Versionsnummer (aus 40.068 wurde 40.68) und eines mit blauem Hintergrund. Am 29. August 2013 folgte die 3D-Fassung. Darin wirkt der Ball plastischer, und das Laufwerk und die Diskette sind detaillierter gezeichnet. Zusätzlich habe ich eine Fassung mit SD-Karte für den Minimig entworfen. Die 2D-Fassung erschien erst zusammen mit der 3D-Fassung, am 31. August 2013 auf Aminet (dort als 44.3fixed geführt). Sie liegt dem Archiv nur der Vollständigkeit halber bei. Mein erster Upload, die Version 44.3, enthielt einen Fehler. Ich habe ihn nach ein bis zwei Stunden durch 44.3fixed ersetzt, so schnell, dass die alte Version keine Downloads hatte.
+
+Das „fixed“ im Versionsnamen geht auf diesen Fehler zurück, ein Kompatibilitätsproblem. Ich hatte die Patches an einem originalen `romboot`-Modul geprüft. Das vom RomSplit von Doobrey erzeugte Modul wich leicht davon ab: Es enthielt nur Hunks und keinen Code, deshalb konnte das Patch-Werkzeug `spatch` die neuen Module daraus nicht aufbauen. Das Release arbeitet mit der Ausgabe des damals neuesten RomSplit. Der Vollständigkeit halber erzeugt sie auch ein `romboot40_1` in voller Größe.
+
+<!-- TODO: Optional: Persönliche Erinnerungen ergänzen (Reaktionen, wer es benutzt hat). -->
+
+### Technische Beschreibung
+
+Das Archiv enthält die Batchdatei `patch.bat`, die Patchdateien `rb40_1.pch` bis `rb44_3.pch` und das Patch-Werkzeug `spatch`. Das Modul selbst gehört nicht zum Archiv: Man liefert es aus dem eigenen ROM-Split.
+
+`spatch` (Copyright © 1992 SAS Institute, Inc.) gehört zur SAS/C-Distribution. Es bringt eine alte Version eines Programms auf eine bessere. Dafür braucht es nur die ausführbare Datei `spatch` und eine Patchdatei (`.pch`), die der Entwickler der verbesserten Software erstellt hat. Der Hersteller hat es eigens für die Weitergabe in Patch-Archiven entwickelt, deshalb darf es weitergegeben werden.
+
+Die Daten der Module stammen aus dem Readme.
+
+| Ergebnis | Moduldatum | Beschreibung |
+|---|---|---|
+| `romboot40_1` | 1993-03-08 | Häkchen, Originalversion (40.0xx) |
+| `romboot40_2` | 2013-07-03 | Häkchen mit Versionskorrektur (40.068 → 40.68) |
+| `romboot40_3` | 2013-07-03 | Häkchen mit Versionskorrektur und blauem Hintergrund |
+| `romboot44_0` | 1998-02-19 | Boing Ball im alten 2D-Stil (Amiga-Inc.-Vorschau) |
+| `romboot44_1` | 2013-07-03 | Boing Ball im alten 2D-Stil, Spritefarben korrigiert |
+| `romboot44_2` | 2013-08-29 | Boing Ball im neuen 3D-Stil, mit SD-Karte (für den Minimig) |
+| `romboot44_3` | 2013-08-29 | Boing Ball im neuen 3D-Stil, mit Diskette |
 
 
-## Images / Bilder
+### Funktionen
 
-Images and photographs related to this project.
+- Sieben `romboot`-Varianten aus einem Ausgangsmodul
+- Häkchen mit korrigierter Versionsnummer (40.68) und mit blauem Hintergrund
+- Boing Ball im alten 2D-Stil mit korrigierten Spritefarben
+- Boing Ball im neuen 3D-Stil mit plastischerem Ball und detaillierterem Laufwerk und Diskette
+- Eine Fassung mit SD-Karte für den Minimig
+- Arbeitet mit der Ausgabe des damals neuesten Remus/RomSplit
+- Erzeugt ein `romboot40_1` in voller Größe
+
+### Voraussetzungen
+
+- Ein Homebrew-ROM-Projekt, das mit Remus/RomSplit gebaut wird
+- Die Datei `romboot_40.1`, von Remus/RomSplit aus dem eigenen Kickstart erzeugt
+- Kickstart 3.1 als Quelle des Originalmoduls (die Zeile „Requires“ auf Aminet nennt Kick3.1)
+- Eine Möglichkeit, die Batchdatei `patch.bat` auszuführen (AmigaDOS `execute`)
+
+### Installation und Verwendung
+
+1. Die aktuelle Datei `romboot_40.1` (von Remus/RomSplit erzeugt) in das Verzeichnis `romboot` des Archivs kopieren.
+2. Das Patch-Skript starten:
+
+```
+execute patch.bat
+```
+
+3. Als Ergebnis entstehen die Module `romboot40_1` bis `romboot44_3`.
+4. Das gewünschte Modul beim Bau der eigenen Homebrew-ROM-Datei verwenden.
+
+### Bekannte Einschränkungen
+
+- Die Patches arbeiten auf dem `romboot`-Modul des eigenen ROM-Splits. Sie sind kein fertiges ROM.
+- Das Archiv ist auf die Ausgabe des RomSplit von 2013 abgestimmt. Wie ältere oder neuere Versionen sich verhalten: *zu ergänzen / to be added*.
+- Der Patch ist inoffiziell. Siehe die Hinweise unten.
+
+### Versionsgeschichte
+
+| Version | Datum | Beschreibung |
+|---------|-------|--------------|
+| 44.3 | 2013-08-31 *(Datum von 44.3fixed)* | Erster Upload mit einem Fehler, nach ein bis zwei Stunden durch 44.3fixed ersetzt; er hatte keine Downloads |
+| 44.3fixed | 2013-08-31 | 3D-Fassung, arbeitet mit der Ausgabe des neuesten RomSplit, erzeugt ein `romboot40_1` in voller Größe; die 2D-Fassung liegt der Vollständigkeit halber bei |
+
+---
+
+## Gallery / Galerie
+
+### Screenshots
+
+<!-- TODO: Screenshots der Bootscreens vom Autor nachliefern lassen: Häkchen (Original, Versionskorrektur, blauer Hintergrund), 2D-Boing-Ball (alt, Spritefarben korrigiert), 3D-Boing-Ball (SD-Karte, Diskette). Die Aminet-Seite hat keinen Screenshot. -->
+
+### Photos / Fotos
+
+<!-- TODO: Fotos vom Autor nachliefern lassen (Homebrew-ROM-Hardware oder Aufbau). -->
+
+---
 
 ## Downloads
 
-Files, source code and related materials where available.
+| File / Datei | Version | Date / Datum | Source / Quelle |
+|---|---|---|---|
+| [romboot44_3.lha](https://aminet.net/util/boot/romboot44_3.lha) | 44.3fixed | 2013-08-31 | Aminet (util/boot); archive with `patch.bat`, the patch files and `spatch` |
+
+---
 
 ## References / Quellen
 
-Additional information, links and acknowledgements.
+- Aminet, romboot44_3: <https://aminet.net/package/util/boot/romboot44_3>
+- Aminet, readme of romboot44_3: <https://aminet.net/util/boot/romboot44_3.readme>
 
-https://aminet.net/package/util/boot/romboot44_3
+---
+
+## Notes / Hinweise
+
+**EN:** The patch is completely unofficial. It has not been approved by Amiga Inc. or by Haage & Partner, and anyone who uses it accepts the whole risk for its quality and performance. As always, no liability.
+
+**DE:** Der Patch ist völlig inoffiziell. Er wurde weder von Amiga Inc. noch von Haage & Partner genehmigt, und wer ihn verwendet, trägt das gesamte Risiko für Qualität und Leistung. Wie immer keine Haftung.
+
+---
+
+<sub>Project page last updated / Seite zuletzt aktualisiert: 2026-12-13</sub>
